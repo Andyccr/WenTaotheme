@@ -1,0 +1,118 @@
+/* Block editor styles that mirror the front-end typography. */
+.editor-styles-wrapper {
+  background: #fff;
+  color: #000;
+  font-family: Lora, "H-Buming", "Source Han Serif", "Songti SC", "Songti TC",
+    "Noto Serif CJK SC", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.78;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+  font-family: Lora, "H-Buming", "Source Han Serif", "Songti SC", "Songti TC",
+    "Noto Serif CJK SC", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.editor-styles-wrapper a {
+  color: #1976d2;
+}
+
+.editor-styles-wrapper code {
+  background: rgba(25, 118, 210, 0.07);
+  border-radius: 3px;
+  padding: 2px 5px;
+  color: #0e4377;
+  font-family: "Fira Mono", "Source Code Pro", Menlo, Consolas, monospace;
+}
+
+.editor-styles-wrapper pre {
+  background: rgba(25, 118, 210, 0.07);
+  border-radius: 5px;
+  padding: 12px 15px;
+  font-family: "Fira Mono", "Source Code Pro", Menlo, Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.editor-styles-wrapper blockquote,
+.editor-styles-wrapper .wp-block-quote {
+  border-left: 3px solid rgba(25, 118, 210, 0.7);
+  background: rgba(25, 118, 210, 0.05);
+  color: #145ca4;
+  padding: 10px 20px;
+  margin: 1.2em 0;
+  font-style: normal;
+}
+
+.editor-styles-wrapper blockquote *,
+.editor-styles-wrapper .wp-block-quote * {
+  color: inherit;
+}
+
+.editor-styles-wrapper figure,
+.editor-styles-wrapper .wp-block-image {
+  margin: 1.6em 0;
+}
+
+.editor-styles-wrapper img {
+  border-radius: 5px;
+}
+
+.editor-styles-wrapper figcaption,
+.editor-styles-wrapper .wp-block-image figcaption {
+  font-family: Montserrat, Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 12.5px;
+  color: rgba(0, 0, 0, 0.45);
+  text-align: center;
+  margin-top: 8px;
+}
+
+.editor-styles-wrapper table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: Montserrat, Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+}
+
+.editor-styles-wrapper th,
+.editor-styles-wrapper td {
+  border: 1px solid #e8e8e8;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.editor-styles-wrapper th {
+  background: rgba(25, 118, 210, 0.05);
+  font-weight: 500;
+}
+
+.editor-styles-wrapper .wp-block-separator {
+  border: 0;
+  border-top: 1px solid #e8e8e8;
+  margin: 2.4em auto;
+}
+
+.editor-styles-wrapper .wp-block-button__link {
+  background: #1976d2;
+  border-radius: 4px;
+  color: #fff;
+  font-family: Montserrat, Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  padding: 10px 22px;
+}
+
+.editor-styles-wrapper .wp-block {
+  max-width: 720px;
+}
+
+.editor-styles-wrapper .wp-block[data-align="wide"],
+.editor-styles-wrapper .wp-block[data-align="full"] {
+  max-width: 1100px;
+}

@@ -1,0 +1,20 @@
+/*
+Theme Name: WenTao
+Theme URI: https://github.com/Andyccr/WenTaotheme
+Author: Andy Chen
+Author URI: https://andyccr.com/
+Description: 问道（WenTao）是一款完整的中文博客 WordPress 主题：左侧固定导航栏、中间文章流、右侧搜索/目录/翻页，移动端抽屉导航与卡片列表。版式参考 BYVoid 与 wendao，内置简体/正體/English 三语切换、夜间模式、封面头图、系列与相关文章。
+Version: 1.1.1
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wentao
+Tags: blog, three-columns, custom-menu, custom-colors, featured-images, editor-style, translation-ready, threaded-comments, right-sidebar, wide-blocks, rtl-language-support
+*/
+
+/*
+ * 实际样式位于 assets/css/main.css（由 functions.php 加载）。
+ * 本文件仅用于声明主题信息与作为父/子主题定位入口。
+ */

@@ -1,0 +1,406 @@
+# Copyright (C) 2026 Andy Chen
+# This file is distributed under the GNU GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WenTao 1.1.0\n"
+"POT-Creation-Date: 2026-12-21 00:00+0800\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: \n"
+"X-Domain: wentao\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+msgid "%1$s %2$s"
+msgstr ""
+
+msgid "%1$s — %2$s"
+msgstr ""
+
+msgid "%s 分钟阅读"
+msgid_plural "%s 分钟阅读"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s 条评论"
+msgid_plural "%s 条评论"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Facebook 链接"
+msgstr ""
+
+msgid "GitHub 链接"
+msgstr ""
+
+msgid "Instagram 链接"
+msgstr ""
+
+msgid "LinkedIn 链接"
+msgstr ""
+
+msgid "RSS"
+msgstr ""
+
+msgid "Telegram 链接"
+msgstr ""
+
+msgid "WenTao 主题选项"
+msgstr ""
+
+msgid "X / Twitter 链接"
+msgstr ""
+
+msgid "上一篇"
+msgstr ""
+
+msgid "上一篇：%s"
+msgstr ""
+
+msgid "上一页"
+msgstr ""
+
+msgid "上次修改时间 %s"
+msgstr ""
+
+msgid "下一篇"
+msgstr ""
+
+msgid "下一篇：%s"
+msgstr ""
+
+msgid "下一页"
+msgstr ""
+
+msgid "主导航"
+msgstr ""
+
+msgid "主题强调色与列表显示选项。"
+msgstr ""
+
+msgid "也可在单篇文章的自定义字段 _wentao_hero 中单独覆盖（cover / text）。"
+msgstr ""
+
+msgid "你的评论正在等待审核。"
+msgstr ""
+
+msgid "例如 %s；留空则不显示图标。"
+msgstr ""
+
+msgid "侧栏"
+msgstr ""
+
+msgid "侧栏副标题"
+msgstr ""
+
+msgid "侧边工具"
+msgstr ""
+
+msgid "全部系列"
+msgstr ""
+
+msgid "共 %s 个标签"
+msgstr ""
+
+msgid "共 %s 篇文章"
+msgid_plural "共 %s 篇文章"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "关于"
+msgstr ""
+
+msgid "关闭菜单"
+msgstr ""
+
+msgid "分类"
+msgstr ""
+
+msgid "分页"
+msgstr ""
+
+msgid "切换夜间模式"
+msgstr ""
+
+msgid "原文"
+msgstr ""
+
+msgid "发表评论"
+msgstr ""
+
+msgid "可使用 {year} 与 {site} 占位符；留空则显示“© 年份 站点名”。"
+msgstr ""
+
+msgid "右侧附加栏"
+msgstr ""
+
+msgid "回到顶部"
+msgstr ""
+
+msgid "在文章列表显示摘要"
+msgstr ""
+
+msgid "在文章列表显示特色图片"
+msgstr ""
+
+msgid "在文章页生成目录"
+msgstr ""
+
+msgid "复制代码"
+msgstr ""
+
+msgid "外观与显示"
+msgstr ""
+
+msgid "封面大图"
+msgstr ""
+
+msgid "已复制"
+msgstr ""
+
+msgid "强调色"
+msgstr ""
+
+msgid "归档"
+msgstr ""
+
+msgid "微博链接"
+msgstr ""
+
+msgid "打开菜单"
+msgstr ""
+
+msgid "找到 %s 篇文章"
+msgid_plural "找到 %s 篇文章"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "提交评论"
+msgstr ""
+
+msgid "搜索"
+msgstr ""
+
+msgid "搜索“%s”的结果"
+msgstr ""
+
+msgid "搜索…"
+msgstr ""
+
+msgid "搜索系列"
+msgstr ""
+
+msgid "搜索："
+msgstr ""
+
+msgid "搜索：%s"
+msgstr ""
+
+msgid "文章"
+msgstr ""
+
+msgid "文章中二级、三级标题达到该数量时才显示目录。"
+msgstr ""
+
+msgid "文章分页"
+msgstr ""
+
+msgid "文章头图样式"
+msgstr ""
+
+msgid "文章导航"
+msgstr ""
+
+msgid "文章目录"
+msgstr ""
+
+msgid "新系列名称"
+msgstr ""
+
+msgid "显示 RSS 图标"
+msgstr ""
+
+msgid "显示在桌面端右侧目录与搜索框下方。"
+msgstr ""
+
+msgid "显示在站点标题下方，例如作者姓名。"
+msgstr ""
+
+msgid "显示最后修改时间"
+msgstr ""
+
+msgid "显示相关文章"
+msgstr ""
+
+msgid "显示系列导航"
+msgstr ""
+
+msgid "显示语言切换"
+msgstr ""
+
+msgid "显示预计阅读时间"
+msgstr ""
+
+msgid "更新系列"
+msgstr ""
+
+msgid "未找到系列。"
+msgstr ""
+
+msgid "本文属于系列《%s》"
+msgstr ""
+
+msgid "标签"
+msgstr ""
+
+msgid "标签："
+msgstr ""
+
+msgid "没有匹配这次搜索的文章，换个关键词试试。"
+msgstr ""
+
+msgid "没有找到内容"
+msgstr ""
+
+msgid "没有找到这个页面。你可以尝试搜索，或返回文章列表。"
+msgstr ""
+
+msgid "没有更新的文章"
+msgstr ""
+
+msgid "没有更早的文章"
+msgstr ""
+
+msgid "没有系列"
+msgstr ""
+
+msgid "浅色"
+msgstr ""
+
+msgid "深色"
+msgstr ""
+
+msgid "添加新系列"
+msgstr ""
+
+msgid "父系列"
+msgstr ""
+
+msgid "父系列："
+msgstr ""
+
+msgid "用于链接、悬停与选中状态。默认 #1976d2。"
+msgstr ""
+
+msgid "目录"
+msgstr ""
+
+msgid "目录最少标题数"
+msgstr ""
+
+msgid "相关日志"
+msgstr ""
+
+msgid "社交链接"
+msgstr ""
+
+msgid "移动端菜单"
+msgstr ""
+
+msgid "站点导航"
+msgstr ""
+
+msgid "系列"
+msgstr ""
+
+msgid "系列列表"
+msgstr ""
+
+msgid "系列列表导航"
+msgstr ""
+
+msgid "系列文章"
+msgstr ""
+
+msgid "系列：%s"
+msgstr ""
+
+msgid "纯文字"
+msgstr ""
+
+msgid "编辑"
+msgstr ""
+
+msgid "编辑文章"
+msgstr ""
+
+msgid "编辑系列"
+msgstr ""
+
+msgid "编辑页面"
+msgstr ""
+
+msgid "置顶"
+msgstr ""
+
+msgid "翻页"
+msgstr ""
+
+msgid "联系邮箱"
+msgstr ""
+
+msgid "自动（有特色图片时使用封面）"
+msgstr ""
+
+msgid "自动（跟随系统）"
+msgstr ""
+
+msgid "评论"
+msgstr ""
+
+msgid "评论已关闭。"
+msgstr ""
+
+msgid "读者仍可通过页面上的按钮手动切换。"
+msgstr ""
+
+msgid "跳到正文"
+msgstr ""
+
+msgid "较新的评论"
+msgstr ""
+
+msgid "较早的评论"
+msgstr ""
+
+msgid "返回文章列表"
+msgstr ""
+
+msgid "还没有内容。"
+msgstr ""
+
+msgid "还没有发布文章。"
+msgstr ""
+
+msgid "还没有标签。"
+msgstr ""
+
+msgid "这里还没有发布内容。"
+msgstr ""
+
+msgid "邮箱"
+msgstr ""
+
+msgid "邮箱地址不会被公开。必填项已用 * 标注。"
+msgstr ""
+
+msgid "配置站点副标题、外观、社交链接与显示选项。"
+msgstr ""
+
+msgid "页脚版权文字"
+msgstr ""
+
+msgid "页面不存在"
+msgstr ""
+
+msgid "默认配色"
+msgstr ""
